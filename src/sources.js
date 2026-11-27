@@ -128,7 +128,7 @@ window.INFO.sources = {
  },
  "slqJupiter": {
   "t": "State Library of Queensland Shop. “Jupiter Mosman: The Gold Discoverer”.",
-  "u": "https://shop.slq.qld.gov.au/products/9781922643216",
+  "u": "https://web.archive.org/web/20251121034918/https://shop.slq.qld.gov.au/products/9781922643216",
   "short": "SLQ, Jupiter Mosman book",
   "note": "Says it took 30 years for his find to be acknowledged and a further 50 years for a monument."
  },

@@ -7,10 +7,10 @@ title: 'The Queensland Gold Rush, 1858 to 1886',
 subtitle: 'An information bank about the goldfields from Canoona in 1858 to Croydon in 1886',
 description: 'A non-fiction information bank about the Queensland gold rush from Canoona in 1858 to Croydon in 1886: overview, map, timeline, places, people, real lives and sources. Includes Chinese miners and Aboriginal people.',
 dateLeft: 'Queensland · 1858 to 1886',
-dateRight: 'By Robin McKean',
+dateRight: 'Information bank',
 theme: '#231a10',
 footnote: 'Aboriginal and Torres Strait Islander readers are advised that this resource names people who have died. Everything in it comes from the sources listed on the Sources page.',
-footer: 'The Queensland Gold Rush. A non-fiction information bank by Robin McKean. This resource has no tracking and no cookies. An earlier choose-your-path story version is kept in the archive folder of the project on GitHub.',
+footer: 'The Queensland Gold Rush. A non-fiction information bank. This resource has no tracking and no cookies. An earlier choose-your-path story version is kept in the project history on GitHub (tag story-version).',
 warning: [
   'This resource is about gold rushes on the Country of Aboriginal people. It says that violence against Aboriginal people and racism against Chinese people happened. It does not describe the violence in detail.',
   'Aboriginal and Torres Strait Islander readers are advised that this resource names people who have died, and that the old records it draws on were written by Europeans.'
